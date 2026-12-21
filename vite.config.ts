@@ -6,7 +6,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
-    base: '/CUISINE-STELLAIRE/',
+    base: '/Cuisine-Stellaire/',
     plugins: [
       react(),
       tailwindcss(),
