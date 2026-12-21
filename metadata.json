@@ -1,0 +1,6 @@
+{
+  "name": "Cuisine Stellaire",
+  "description": "Timeless gastronomy and bespoke banquet catering since 1975. Explore packages, customize menus and event styling, and schedule your private food tasting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
