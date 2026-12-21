@@ -10,9 +10,8 @@ export default defineConfig(() => {
     plugins: [
       react(),
       tailwindcss(),
-      // Copies src/assets into dist/ so root-relative URLs like
-      // "/src/assets/images/..." (e.g. generate_image output) still resolve
-      // in production builds. Do not remove.
+      // Copies src/assets into dist/ so URLs prefixed with BASE_URL continue
+      // to resolve from the project path on GitHub Pages. Do not remove.
       {
         name: 'copy-unbundled-src-assets',
         apply: 'build',

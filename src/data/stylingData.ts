@@ -5,6 +5,7 @@ import {
   ColorFamily,
   PortfolioEvent,
 } from '../types/catering';
+import { assetUrl } from '../utils/assetUrl';
 
 export const COLOR_FAMILIES: ColorFamily[] = [
   {
@@ -228,8 +229,8 @@ export const CLIENT_REVIEWS: ClientReview[] = [
     eventType: 'Wedding Reception · 200 Guests',
     quote: 'The Beef Kare-Kare and slow-roasted beef were culinary triumphs. Every guest photographed the crimson and gold buffet styling.',
     accentHex: '#6D131D',
-    avatarUrl: '/src/assets/images/review_avatar_vivienne_1797766364737.jpg',
-    reviewPhotoUrl: '/src/assets/images/review_event_buffet_setup_1797766366802.jpg',
+    avatarUrl: assetUrl('/src/assets/images/review_avatar_vivienne_1797766364737.jpg'),
+    reviewPhotoUrl: assetUrl('/src/assets/images/review_event_buffet_setup_1797766366802.jpg'),
     reviewPhotoAlt: 'Crimson velvet and brass chafer banquet buffet setup',
   },
   {
@@ -240,8 +241,8 @@ export const CLIENT_REVIEWS: ClientReview[] = [
     eventType: 'Silver Anniversary · 150 Guests',
     quote: 'Every detail of the table linens, crystal stemware, and gilded chafers was immaculate. The waitstaff anticipated every request.',
     accentHex: '#966F27',
-    avatarUrl: '/src/assets/images/review_avatar_arthur_marla_1797766364107.jpg',
-    reviewPhotoUrl: '/src/assets/images/review_event_table_setting_1797766366985.jpg',
+    avatarUrl: assetUrl('/src/assets/images/review_avatar_arthur_marla_1797766364107.jpg'),
+    reviewPhotoUrl: assetUrl('/src/assets/images/review_event_table_setting_1797766366985.jpg'),
     reviewPhotoAlt: 'Antique gold charger plates and blush rose centerpiece table setting',
   },
   {
@@ -252,8 +253,8 @@ export const CLIENT_REVIEWS: ClientReview[] = [
     eventType: 'Executive Gala · 200 Guests',
     quote: 'Cuisine Stellaire has catered our family milestones for decades. Their food tasting made choosing our seven mains a delight.',
     accentHex: '#4A0B12',
-    avatarUrl: '/src/assets/images/review_avatar_julian_1797766365172.jpg',
-    reviewPhotoUrl: '/src/assets/images/food_roast_beef_gravy_1797766651844.jpg',
+    avatarUrl: assetUrl('/src/assets/images/review_avatar_julian_1797766365172.jpg'),
+    reviewPhotoUrl: assetUrl('/src/assets/images/food_roast_beef_gravy_1797766651844.jpg'),
     reviewPhotoAlt: 'Herb-crusted roast beef sliced with red wine shallot gravy',
   },
   {
@@ -264,8 +265,8 @@ export const CLIENT_REVIEWS: ClientReview[] = [
     eventType: '18th Debut Ball · 150 Guests',
     quote: 'Our daughter wanted a vintage rose-and-gold ballroom. From the custom monogram backdrop to the Crème Brûlée, everything sang.',
     accentHex: '#B77B82',
-    avatarUrl: '/src/assets/images/review_avatar_beatrice_noel_1797766651412.jpg',
-    reviewPhotoUrl: '/src/assets/images/review_event_cake_salon_1797766366996.jpg',
+    avatarUrl: assetUrl('/src/assets/images/review_avatar_beatrice_noel_1797766651412.jpg'),
+    reviewPhotoUrl: assetUrl('/src/assets/images/review_event_cake_salon_1797766366996.jpg'),
     reviewPhotoAlt: 'Three-tier ivory vintage wedding and debut cake adorned with blush roses',
   },
   {
@@ -276,8 +277,8 @@ export const CLIENT_REVIEWS: ClientReview[] = [
     eventType: 'Golden Jubilee · 100 Guests',
     quote: 'Package A felt abundantly luxurious. Guests went back twice for the Buttered Shrimp and Pesto, and dietary notes were respected strictly.',
     accentHex: '#5E6837',
-    avatarUrl: '/src/assets/images/review_avatar_clarissa_1797766650452.jpg',
-    reviewPhotoUrl: '/src/assets/images/food_buttered_shrimp_1797765819709.jpg',
+    avatarUrl: assetUrl('/src/assets/images/review_avatar_clarissa_1797766650452.jpg'),
+    reviewPhotoUrl: assetUrl('/src/assets/images/food_buttered_shrimp_1797765819709.jpg'),
     reviewPhotoAlt: 'Garlic buttered tiger prawns plated on gold-trimmed porcelain',
   },
   {
@@ -288,8 +289,8 @@ export const CLIENT_REVIEWS: ClientReview[] = [
     eventType: 'Wedding Reception · 150 Guests',
     quote: 'It felt less like hiring a caterer and more like welcoming an old family house chef into our celebration. Worth every peso.',
     accentHex: '#7A3E1F',
-    avatarUrl: '/src/assets/images/review_avatar_tomas_elena_1797766653273.jpg',
-    reviewPhotoUrl: '/src/assets/images/food_creme_brulee_1797765822641.jpg',
+    avatarUrl: assetUrl('/src/assets/images/review_avatar_tomas_elena_1797766653273.jpg'),
+    reviewPhotoUrl: assetUrl('/src/assets/images/food_creme_brulee_1797765822641.jpg'),
     reviewPhotoAlt: 'Torched crème brûlée dessert with fresh raspberries and gold leaf',
   },
 ];
@@ -301,7 +302,7 @@ export const GALLERY_ITEMS = [
     caption: 'Crimson Velvet Draping · 220 Guests',
     accentHex: '#6D131D',
     kind: 'buffet' as const,
-    photoUrl: '/src/assets/images/review_event_buffet_setup_1797766366802.jpg',
+    photoUrl: assetUrl('/src/assets/images/review_event_buffet_setup_1797766366802.jpg'),
   },
   {
     id: 'gal-2',
@@ -309,7 +310,7 @@ export const GALLERY_ITEMS = [
     caption: 'Antique Brass & Linen Detail',
     accentHex: '#966F27',
     kind: 'seating' as const,
-    photoUrl: '/src/assets/images/review_event_table_setting_1797766366985.jpg',
+    photoUrl: assetUrl('/src/assets/images/review_event_table_setting_1797766366985.jpg'),
   },
   {
     id: 'gal-3',
@@ -317,7 +318,7 @@ export const GALLERY_ITEMS = [
     caption: 'Three-Tier Floral Presentation',
     accentHex: '#B77B82',
     kind: 'auxiliary' as const,
-    photoUrl: '/src/assets/images/review_event_cake_salon_1797766366996.jpg',
+    photoUrl: assetUrl('/src/assets/images/review_event_cake_salon_1797766366996.jpg'),
   },
   {
     id: 'gal-4',
@@ -325,7 +326,7 @@ export const GALLERY_ITEMS = [
     caption: 'Herb-Crusted Sirloin & Shallot Jus',
     accentHex: '#5D1A28',
     kind: 'buffet' as const,
-    photoUrl: '/src/assets/images/food_roast_beef_gravy_1797766651844.jpg',
+    photoUrl: assetUrl('/src/assets/images/food_roast_beef_gravy_1797766651844.jpg'),
   },
   {
     id: 'gal-5',
@@ -333,7 +334,7 @@ export const GALLERY_ITEMS = [
     caption: 'Focaccia, Tartlets & Fig Bruschetta',
     accentHex: '#14493C',
     kind: 'seating' as const,
-    photoUrl: '/src/assets/images/food_canape_board_1797766278235.jpg',
+    photoUrl: assetUrl('/src/assets/images/food_canape_board_1797766278235.jpg'),
   },
   {
     id: 'gal-6',
@@ -341,7 +342,7 @@ export const GALLERY_ITEMS = [
     caption: 'Plated Fine Dining Presentation',
     accentHex: '#182B49',
     kind: 'auxiliary' as const,
-    photoUrl: '/src/assets/images/food_pan_seared_salmon_1797766652228.jpg',
+    photoUrl: assetUrl('/src/assets/images/food_pan_seared_salmon_1797766652228.jpg'),
   },
 ];
 
